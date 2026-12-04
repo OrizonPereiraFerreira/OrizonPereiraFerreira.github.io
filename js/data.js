@@ -100,6 +100,17 @@ const DATA = {
    "venue": "arXiv, 2026"
   }
  ],
+ "software": [
+  {
+   "name": "Portfolio Lab · B3",
+   "url": "https://www.portfoliolab.com.br/",
+   "repo": "au-gusto/portfolio-lab",
+   "code": "https://github.com/au-gusto/portfolio-lab",
+   "authors": "A. D. Farias, O. P. Ferreira",
+   "description": "Web app that compares portfolio allocation strategies on the Brazilian stock market (B3): risk parity, efficient (Markowitz) portfolio, minimum variance and naive 1/N, against CDI, Ibovespa, savings and IPCA. The strategies run as real Python (NumPy, pandas, SciPy) inside the browser, and their code can be read and edited in the interface.",
+   "tags": ["TypeScript", "Python in the browser"]
+  }
+ ],
  "events": {
   "forthcoming": [
    {
@@ -2153,7 +2164,7 @@ const DATA = {
    },
    {
     "year": "2026–",
-    "name": "Augusto Duarte Faria",
+    "name": "Augusto Duarte Farias",
     "title": "Undergraduate research",
     "info": "Universidade Federal de Goiás",
     "doc": "",

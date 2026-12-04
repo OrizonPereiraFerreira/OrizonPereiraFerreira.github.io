@@ -78,6 +78,22 @@
   el("pub-code").addEventListener("change", renderPubs);
   renderPubs();
 
+  // Software
+  el("software-list").innerHTML =
+    "<div class='cards software'>" +
+    (DATA.software || [])
+      .map(
+        (w) =>
+          "<div class='card'><div class='ptitle'><a href='" + esc(w.url) + "'>" + esc(w.name) + "</a></div>" +
+          "<div class='meta'>" + esc(w.authors) + "</div>" +
+          "<p class='desc'>" + esc(w.description) + "</p>" +
+          "<div class='row'><span class='tags'>" + (w.tags || []).map((t) => "<span class='chip'>" + esc(t) + "</span>").join(" ") + "</span>" +
+          "<span class='links'><a class='badge' href='" + esc(w.url) + "'>" + ICON.link + "Open app</a>" +
+          (w.code ? " <a class='badge code' href='" + esc(w.code) + "'>" + ICON.code + "Code</a>" : "") + "</span></div></div>"
+      )
+      .join("") +
+    "</div>";
+
   // Supervision
   function people(list) {
     return (

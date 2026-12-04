@@ -117,6 +117,9 @@ figcaption { color: #4d5860; font-size: 0.86rem; margin-top: 8px; }
 .card .meta { color: var(--muted); font-size: 0.88rem; }
 .card .row { display: flex; justify-content: space-between; align-items: center; margin-top: auto; padding-top: 8px; }
 .chip { font-size: 0.75rem; font-weight: 600; padding: 2px 8px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); }
+.cards.software { grid-template-columns: minmax(0, 680px); }
+.card .desc { margin: 4px 0 0; font-size: 0.94rem; line-height: 1.5; }
+.card .tags, .card .links { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
 .note { color: var(--muted); font-size: 0.9rem; margin: 12px 0 0; }
 
 /* Publications */
