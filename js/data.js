@@ -2172,7 +2172,7 @@ const DATA = {
     "title": "Undergraduate research",
     "info": "Universidade Federal de Goiás",
     "doc": "",
-    "lattes": ""
+    "lattes": "https://github.com/au-gusto"
    }
   ],
   "phd": [
