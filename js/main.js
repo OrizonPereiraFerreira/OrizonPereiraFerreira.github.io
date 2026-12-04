@@ -86,8 +86,7 @@
       .map(
         (w) =>
           "<div class='card'><div class='ptitle'><a href='" + esc(w.url) + "'>" + esc(w.name) + "</a></div>" +
-          "<div class='meta'>" + w.authors.map((a) => esc(a.name)).join(", ") + "</div>" +
-          "<div class='gh'>" + w.authors.filter((a) => a.github).map((a) => "<a class='badge' href='" + esc(a.github) + "' title='GitHub of " + esc(a.name) + "'>" + ICON.github + esc(a.github.replace("https://github.com/", "")) + "</a>").join("") + "</div>" +
+          "<div class='meta'>" + w.authors.map((a) => (a.github ? "<a class='author' href='" + esc(a.github) + "' title='GitHub: " + esc(a.github.replace("https://github.com/", "")) + "'>" + ICON.github + esc(a.name) + "</a>" : esc(a.name))).join(", ") + "</div>" +
           "<p class='desc'>" + esc(w.description) + "</p>" +
           "<div class='row'><span class='tags'>" + (w.tags || []).map((t) => "<span class='chip'>" + esc(t) + "</span>").join(" ") + "</span>" +
           "<span class='links'><a class='badge' href='" + esc(w.url) + "'>" + ICON.link + "Open app</a>" +

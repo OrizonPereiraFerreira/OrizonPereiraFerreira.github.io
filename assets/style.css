@@ -118,7 +118,8 @@ figcaption { color: #4d5860; font-size: 0.86rem; margin-top: 8px; }
 .card .row { display: flex; justify-content: space-between; align-items: center; margin-top: auto; padding-top: 8px; }
 .chip { font-size: 0.75rem; font-weight: 600; padding: 2px 8px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); }
 .cards.software { grid-template-columns: minmax(0, 680px); }
-.card .gh { display: flex; flex-wrap: wrap; gap: 6px; }
+.card .meta a.author { color: var(--accent); white-space: nowrap; }
+.card .meta a.author svg { width: 13px; height: 13px; fill: currentColor; vertical-align: -2px; margin-right: 4px; }
 .badge svg.fill { fill: currentColor; stroke: none; }
 .card .desc { margin: 4px 0 0; font-size: 0.94rem; line-height: 1.5; }
 .card .tags, .card .links { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
