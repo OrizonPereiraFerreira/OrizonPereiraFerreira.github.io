@@ -85,7 +85,7 @@
       .map(
         (w) =>
           "<div class='card'><div class='ptitle'><a href='" + esc(w.url) + "'>" + esc(w.name) + "</a></div>" +
-          "<div class='meta'>" + esc(w.authors) + "</div>" +
+          "<div class='meta'>" + w.authors.map((a) => (a.github ? "<a class='coauthor' href='" + esc(a.github) + "'>" + esc(a.name) + "</a>" : esc(a.name))).join(", ") + "</div>" +
           "<p class='desc'>" + esc(w.description) + "</p>" +
           "<div class='row'><span class='tags'>" + (w.tags || []).map((t) => "<span class='chip'>" + esc(t) + "</span>").join(" ") + "</span>" +
           "<span class='links'><a class='badge' href='" + esc(w.url) + "'>" + ICON.link + "Open app</a>" +

@@ -106,7 +106,11 @@ const DATA = {
    "url": "https://www.portfoliolab.com.br/",
    "repo": "au-gusto/portfolio-lab",
    "code": "https://github.com/au-gusto/portfolio-lab",
-   "authors": "A. D. Farias, O. P. Ferreira",
+   "authors": [
+    {"name": "A. D. Farias", "github": "https://github.com/au-gusto"},
+    {"name": "M. V. Lemes", "github": "https://github.com/maxlemes"},
+    {"name": "O. P. Ferreira", "github": "https://github.com/OrizonPereiraFerreira"}
+   ],
    "description": "Web app that compares portfolio allocation strategies on the Brazilian stock market (B3): risk parity, efficient (Markowitz) portfolio, minimum variance and naive 1/N, against CDI, Ibovespa, savings and IPCA. The strategies run as real Python (NumPy, pandas, SciPy) inside the browser, and their code can be read and edited in the interface.",
    "tags": ["TypeScript", "Python in the browser"]
   }
