@@ -107,12 +107,24 @@ const DATA = {
    "repo": "au-gusto/portfolio-lab",
    "code": "https://github.com/au-gusto/portfolio-lab",
    "authors": [
-    {"name": "A. D. Farias", "github": "https://github.com/au-gusto"},
-    {"name": "O. P. Ferreira", "github": "https://github.com/OrizonPereiraFerreira"},
-    {"name": "M. V. Lemes", "github": "https://github.com/maxlemes"}
+    {
+     "name": "A. D. Farias",
+     "github": "https://github.com/au-gusto"
+    },
+    {
+     "name": "O. P. Ferreira",
+     "github": "https://github.com/OrizonPereiraFerreira"
+    },
+    {
+     "name": "M. V. Lemes",
+     "github": "https://github.com/maxlemes"
+    }
    ],
    "description": "Web app that compares portfolio allocation strategies on the Brazilian stock market (B3): risk parity, efficient (Markowitz) portfolio, minimum variance and naive 1/N, against CDI, Ibovespa, savings and IPCA. The strategies run as real Python (NumPy, pandas, SciPy) inside the browser, and their code can be read and edited in the interface.",
-   "tags": ["TypeScript", "Python in the browser"]
+   "tags": [
+    "TypeScript",
+    "Python in the browser"
+   ]
   }
  ],
  "events": {
@@ -1159,7 +1171,7 @@ const DATA = {
      "ref": "72(1), 159–177",
      "year": 2019,
      "url": "https://doi.org/10.1007/s10589-018-0040-0",
-     "pdf": "https://files.cercomp.ufg.br/weby/up/328/o/ProbMult31Mar2015.pdf",
+     "pdf": "",
      "code": "",
      "venueUrl": "https://link.springer.com/journal/10589"
     },
@@ -1175,7 +1187,7 @@ const DATA = {
      "ref": "562, 205–222",
      "year": 2019,
      "url": "https://doi.org/10.1016/j.laa.2018.10.011",
-     "pdf": "https://files.cercomp.ufg.br/weby/up/328/o/ProbMult31Mar2015.pdf",
+     "pdf": "https://arxiv.org/pdf/1804.02907",
      "code": "",
      "venueUrl": "https://www.sciencedirect.com/journal/linear-algebra-and-its-applications"
     },
@@ -1190,7 +1202,7 @@ const DATA = {
      "ref": "73(3), 537–545",
      "year": 2019,
      "url": "https://doi.org/10.1007/s10898-018-0710-6",
-     "pdf": "https://files.cercomp.ufg.br/weby/up/328/o/ProbMult31Mar2015.pdf",
+     "pdf": "https://arxiv.org/pdf/1704.07665",
      "code": "",
      "venueUrl": "https://link.springer.com/journal/10898"
     },
@@ -1221,7 +1233,7 @@ const DATA = {
      "ref": "98(8), 1461–1477",
      "year": 2019,
      "url": "https://doi.org/10.1080/00036811.2018.1430779",
-     "pdf": "https://files.cercomp.ufg.br/weby/up/328/o/ProbMult31Mar2015.pdf",
+     "pdf": "",
      "code": "",
      "venueUrl": "https://www.tandfonline.com/journals/gapa20"
     },
@@ -1253,7 +1265,7 @@ const DATA = {
      "ref": "177(1), 181–200",
      "year": 2018,
      "url": "https://doi.org/10.1007/s10957-018-1258-9",
-     "pdf": "https://files.cercomp.ufg.br/weby/up/328/o/ProbMult31Mar2015.pdf",
+     "pdf": "",
      "code": "",
      "venueUrl": "https://link.springer.com/journal/10957"
     },
@@ -1395,7 +1407,7 @@ const DATA = {
      "ref": "68(2), 387–411",
      "year": 2017,
      "url": "https://doi.org/10.1007/s10898-016-0472-y",
-     "pdf": "https://files.cercomp.ufg.br/weby/up/328/o/ProbMult31Mar2015.pdf",
+     "pdf": "https://arxiv.org/pdf/1505.05573",
      "code": "",
      "venueUrl": "https://link.springer.com/journal/10898"
     },
@@ -1444,7 +1456,7 @@ const DATA = {
      "ref": "301, 91–100",
      "year": 2016,
      "url": "https://doi.org/10.1016/j.cam.2016.01.040",
-     "pdf": "https://files.cercomp.ufg.br/weby/up/328/o/ProbMult31Mar2015.pdf",
+     "pdf": "https://arxiv.org/pdf/1508.01582",
      "code": "https://github.com/OrizonPereiraFerreira/semismooth-newton-piecewise-linear",
      "venueUrl": "https://www.sciencedirect.com/journal/journal-of-computational-and-applied-mathematics"
     },
