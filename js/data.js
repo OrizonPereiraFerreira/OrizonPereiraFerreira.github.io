@@ -1,7 +1,7 @@
 // Data of the page. To add a paper, copy an entry of the right list and edit it.
 // Fields: n (number in the CV), authors, title, venue, ref (volume(issue), pages), year, url (DOI), pdf, code, status.
 const DATA = {
- "updated": "November 2026",
+ "updated": "December 2026",
  "code": [
   {
    "repo": "pwsc-l1pca-numerics",
@@ -393,6 +393,23 @@ const DATA = {
    "name": "Preprints",
    "byYear": false,
    "items": [
+    {
+     "authors": [
+      "E. G. Birgin",
+      "O. P. Ferreira",
+      "G. Haeser",
+      "J. G. Melo",
+      "L. F. Prudente"
+     ],
+     "title": "Intrinsic sharp and smooth augmented Lagrangian methods for constrained optimization on Riemannian manifolds",
+     "venue": "arXiv:2612.00257",
+     "ref": "",
+     "year": 2026,
+     "url": "https://arxiv.org/abs/2612.00257",
+     "pdf": "",
+     "code": "",
+     "venueUrl": "https://arxiv.org/abs/2612.00257"
+    },
     {
      "authors": [
       "O. P. Ferreira",
