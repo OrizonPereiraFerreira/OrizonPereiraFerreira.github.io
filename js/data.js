@@ -395,6 +395,21 @@ const DATA = {
    "items": [
     {
      "authors": [
+      "B. B. Upadhyay",
+      "S. Poddar",
+      "G. Caristi",
+      "O. P. Ferreira"
+     ],
+     "title": "A projected subgradient method for nonsmooth multiobjective optimization on Hadamard manifolds",
+     "venue": "Manuscript",
+     "ref": "",
+     "year": 2026,
+     "url": "",
+     "pdf": "",
+     "code": "https://github.com/OrizonPereiraFerreira/psg-multiobjective-hadamard"
+    },
+    {
+     "authors": [
       "E. G. Birgin",
       "O. P. Ferreira",
       "G. Haeser",
