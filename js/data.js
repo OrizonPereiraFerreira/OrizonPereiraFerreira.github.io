@@ -596,10 +596,9 @@ const DATA = {
      ],
      "title": "A spectral conjugate gradient algorithm for vector optimization",
      "venue": "Optimization Methods and Software",
-     "ref": "",
+     "ref": "41(5), 1252–1284",
      "year": 2026,
      "url": "https://doi.org/10.1080/10556788.2026.2705555",
-     "status": "To appear",
      "pdf": "",
      "code": "",
      "venueUrl": "https://www.tandfonline.com/journals/goms20"
