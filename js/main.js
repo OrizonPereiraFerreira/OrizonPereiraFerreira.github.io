@@ -46,7 +46,17 @@
   }
 
   // Publications
-  const groups = DATA.publications; // [{name, byYear, items:[...]}]
+  // Sort before filtering so searches retain the same visible numbers.
+  // Work on copies to keep the original CV numbers in DATA.
+  const pending = (p) => p.status === "To appear" || !p.ref;
+  const dateKey = (p) => p.publicationDate || String(p.year || "");
+  const groups = DATA.publications.map((g) => {
+    if (g.name !== "Articles in journals") return g;
+    const items = g.items.slice().sort((a, b) =>
+      Number(pending(b)) - Number(pending(a)) || dateKey(b).localeCompare(dateKey(a))
+    );
+    return { ...g, items: items.map((p, i) => ({ ...p, n: items.length - i })) };
+  });
   const total = groups.reduce((s, g) => s + g.items.length, 0);
   el("pub-count").textContent = total + " items";
   // Preprints have no stored number: count them down like the other lists.

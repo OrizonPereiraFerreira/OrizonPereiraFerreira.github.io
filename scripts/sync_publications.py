@@ -155,6 +155,26 @@ def ref_of(biblio):
     return ref
 
 
+def set_publication_date(item, work):
+    """Prefer the dated journal issue, then the online release or citation year."""
+    date = work.get("publication_date") or ""
+    if item.get("ref"):
+        try:
+            url = "https://api.crossref.org/works/" + urllib.parse.quote(doi_of(item["url"]))
+            meta = json.loads(fetch(url))["message"]
+            parts = (meta.get("published-print") or {}).get("date-parts", [[]])[0]
+            if len(parts) >= 2 and parts[0] == item["year"]:
+                date = "-".join(str(part).zfill(2) for part in parts)
+        except (OSError, ValueError, KeyError, IndexError, TypeError) as err:
+            print(f"Could not read issue date for {item['url']}: {err}", file=sys.stderr)
+        if not date.startswith(str(item["year"])):
+            date = ""
+    if date:
+        item["publicationDate"] = date
+    else:
+        item.pop("publicationDate", None)
+
+
 def work_arxiv_ids(w):
     return {arxiv_of(l.get("landing_page_url")) for l in w.get("locations", [])} - {""}
 
@@ -206,6 +226,7 @@ def main():
                 "url": "https://doi.org/" + doi_of(w["doi"]), "pdf": "", "code": ""}
         if not ref:
             item["status"] = "To appear"
+        set_publication_date(item, w)
         if venue_url:
             item["venueUrl"] = venue_url
         return item
@@ -310,6 +331,7 @@ def main():
             p["ref"] = ref
             p["year"] = w.get("publication_year") or p["year"]
             del p["status"]
+            set_publication_date(p, w)
             changes.append(f"volume and pages: {plain(p['title'])} -> {ref} [{doi_of(p['url'])}]")
 
     if not changes:

@@ -4,6 +4,14 @@ Source of the academic page of Orizon P. Ferreira: https://orizonpereiraferreira
 
 Plain HTML, CSS and JavaScript. To add a paper, a repository or a student, edit `js/data.js`.
 
+## Journal order
+
+Articles marked "To appear" or without a reference come first. Each group is
+sorted newest first by `publicationDate` (YYYY-MM-DD or YYYY-MM), falling back
+to the citation year. Use the issue date when available and the online release
+otherwise. Ties preserve the source order. The displayed numbers follow this
+order, while `n` in the data keeps the CV number.
+
 ## Automatic publication updates
 
 Every Monday the workflow `.github/workflows/sync-publications.yml` runs
